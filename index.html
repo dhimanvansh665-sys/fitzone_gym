@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Contenta · Golf, Weddings & Events in Gold Country</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f3ea;--ink:#1c2119;--green:#1f3a2b;--green2:#2e5a41;--gold:#b5832a;--muted:#5d6757;--card:#ffffff;--line:#d9d6c6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#121a14;--ink:#ecebe0;--green:#0c1710;--green2:#7fb08f;--gold:#d9a64a;--muted:#a3ad9d;--card:#1a251d;--line:#2c3a2f}}
+:root[data-theme="dark"]{--bg:#121a14;--ink:#ecebe0;--green:#0c1710;--green2:#7fb08f;--gold:#d9a64a;--muted:#a3ad9d;--card:#1a251d;--line:#2c3a2f}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Karla,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:14px 5vw;flex-wrap:wrap;gap:8px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.logo{font-family:Fraunces,serif;font-size:1.35rem;text-decoration:none;font-weight:600}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;font-size:.95rem}
+nav a:hover{color:var(--gold)}
+.hero{background:linear-gradient(#e9dfb8 0%,#f1e7c4 38%,#f5f3ea 38.1%);position:relative;overflow:hidden}
+:root[data-theme="dark"] .hero{background:linear-gradient(#2a2e3b,#4b3a3a 45%,#121a14 45.1%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero{background:linear-gradient(#2a2e3b,#4b3a3a 45%,#121a14 45.1%)}}
+.hero-in{padding:9vh 5vw 0;max-width:1100px;margin:auto;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.6rem,7.5vw,5.6rem);max-width:12ch;color:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero h1{color:#f0e6c6}}
+.hero p.lead{max-width:34ch;font-size:1.2rem;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;text-decoration:none;font-weight:700;background:var(--green);color:#f5f3ea;border:2px solid var(--green)}
+.btn.alt{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn:hover{transform:translateY(-2px)}
+.hills{display:block;width:100%;height:auto;margin-top:-6vw}
+section{padding:80px 5vw;max-width:1100px;margin:auto}
+h2{font-size:clamp(2rem,4.5vw,3.2rem);margin-bottom:18px;color:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:#d9e6d3}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.two p{max-width:60ch}
+.facts{list-style:none;padding:0;margin:0;border-left:4px solid var(--gold);padding-left:24px}
+.facts li{padding:10px 0;border-bottom:1px solid var(--line)}
+.facts b{display:block;font-family:Fraunces,serif;font-size:1.25rem}
+.band{background:var(--green);color:#f0ede0;max-width:none}
+.band .wrap{max-width:1100px;margin:auto}
+.band h2{color:#f4e8c1}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.card{background:var(--card);color:var(--ink);padding:28px;border-radius:6px;border-top:5px solid var(--gold)}
+.card h3{font-size:1.5rem;margin-bottom:8px;color:var(--green)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card h3{color:#d9e6d3}}
+.card p{margin:0;color:var(--muted)}
+.event{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 8px 8px;background:linear-gradient(#e7d9a5,#c9a85a 45%,#4e7a58 45.1%,#1f3a2b);position:relative;overflow:hidden;max-width:380px;width:100%;margin:auto}
+.arch svg{position:absolute;inset:0;width:100%;height:100%}
+.list{padding:0;list-style:none;margin:18px 0 26px}
+.list li{padding:8px 0 8px 26px;position:relative}
+.list li::before{content:"";position:absolute;left:0;top:17px;width:12px;height:2px;background:var(--gold)}
+.visit address{font-style:normal;font-size:1.1rem}
+.map{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:28px}
+.map svg{width:100%;height:auto;display:block}
+footer{background:var(--green);color:#cfd8c8;padding:36px 5vw;text-align:center;font-size:.95rem}
+footer strong{font-family:Fraunces,serif;font-size:1.3rem;color:#f4e8c1;display:block;margin-bottom:6px}
+@media (max-width:760px){.two,.event,.cols{grid-template-columns:1fr}section{padding:56px 5vw}nav{gap:14px}}
+@media (prefers-reduced-motion:no-preference){.hero h1{animation:rise .9s ease both}@keyframes rise{from{opacity:0;transform:translateY(18px)}}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#top">La Contenta</a>
+  <nav aria-label="Main">
+    <a href="#golf">Golf</a><a href="#weddings">Weddings</a><a href="#groups">Groups & tournaments</a><a href="#visit">Visit</a>
+  </nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="hero-in">
+    <h1>Golf and gatherings in Gold Country</h1>
+    <p class="lead">Thirty-five miles east of Stockton, La Contenta hosts tournament play, country club weddings and special events among the foothill oaks.</p>
+    <div class="btns"><a class="btn" href="#visit">Plan your visit</a><a class="btn alt" href="#weddings">See wedding venue</a></div>
+  </div>
+  <svg class="hills" viewBox="0 0 1200 260" preserveAspectRatio="none" role="img" aria-label="Rolling golden foothills with oak trees">
+    <circle cx="930" cy="70" r="46" fill="#d9a64a" opacity=".85"/>
+    <path d="M0 150 C200 70 360 120 560 100 S960 60 1200 120 V260 H0Z" fill="#c8b873"/>
+    <path d="M0 190 C220 130 420 170 640 150 S1000 120 1200 170 V260 H0Z" fill="#4e7a58"/>
+    <path d="M0 230 C260 190 520 220 760 200 S1060 190 1200 215 V260 H0Z" fill="#1f3a2b"/>
+    <g fill="#14291d"><rect x="215" y="150" width="6" height="34"/><ellipse cx="218" cy="140" rx="34" ry="22"/>
+    <rect x="812" y="138" width="6" height="34"/><ellipse cx="815" cy="128" rx="40" ry="24"/>
+    <rect x="1040" y="160" width="5" height="26"/><ellipse cx="1042" cy="152" rx="26" ry="17"/></g>
+    <rect x="620" y="170" width="2" height="30" fill="#f5f3ea"/><path d="M622 170 l22 7 -22 7z" fill="#b5832a"/>
+  </svg>
+</div>
+
+<section id="golf" class="two">
+  <div>
+    <h2>A course that rewards a relaxed round</h2>
+    <p>La Contenta sits in the rolling hills of Gold Country, with oak-lined fairways and open foothill views. It is an easy drive from Stockton and the Central Valley, and a natural stop for anyone exploring the Sierra foothills.</p>
+    <p>Whether you play weekly or just once a year, the club is set up to make the day simple: arrive, warm up, tee off, and finish with a meal on the clubhouse side.</p>
+  </div>
+  <ul class="facts">
+    <li><b>35 miles east of Stockton</b>Straightforward drive from the Central Valley.</li>
+    <li><b>Gold Country setting</b>Foothill oaks, grassy hills and wide skies.</li>
+    <li><b>Golf, dining and events</b>One property for play, celebration and everything after.</li>
+  </ul>
+</section>
+
+<section id="groups" class="band">
+  <div class="wrap">
+    <h2>Groups and tournament play</h2>
+    <p style="max-width:62ch">From company outings to charity scrambles and club championships, La Contenta welcomes groups of every size. Tell us the date, the headcount and the format, and we will help you shape the day.</p>
+    <div class="cols">
+      <div class="card"><h3>Charity events</h3><p>Raise money on the course with a format that suits both low and high handicaps.</p></div>
+      <div class="card"><h3>Corporate outings</h3><p>Team days with golf, lunch and awards, planned so the schedule runs on time.</p></div>
+      <div class="card"><h3>Club and league play</h3><p>Regular groups and one-off tournaments, with scoring and prizes handled together.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="weddings" class="event">
+  <div class="arch" role="img" aria-label="Wedding arch at sunset over the fairway">
+    <svg viewBox="0 0 380 475"><circle cx="190" cy="210" r="60" fill="#f4e0a0" opacity=".8"/><path d="M0 300 C100 260 260 290 380 255 V475 H0Z" fill="#4e7a58"/><path d="M0 360 C120 330 260 360 380 335 V475 H0Z" fill="#1f3a2b"/><g fill="none" stroke="#f5f3ea" stroke-width="5"><path d="M140 400 V270 a50 50 0 0 1 100 0 V400"/></g><g fill="#d9a64a"><circle cx="140" cy="300" r="7"/><circle cx="240" cy="300" r="7"/><circle cx="190" cy="220" r="8"/></g></svg>
+  </div>
+  <div>
+    <h2>Country club weddings, with the hills as your backdrop</h2>
+    <p>Exchange vows outdoors, celebrate indoors, and let the foothill light do the decorating. La Contenta offers the full country club experience for weddings and special events.</p>
+    <ul class="list">
+      <li>Ceremonies and receptions on one property</li>
+      <li>Rehearsal dinners, showers and anniversary parties</li>
+      <li>Retirement, graduation and milestone celebrations</li>
+    </ul>
+    <a class="btn" href="#visit">Ask about your date</a>
+  </div>
+</section>
+
+<section id="visit" class="two visit">
+  <div>
+    <h2>Visit La Contenta</h2>
+    <p>Located 35 miles east of Stockton, California, in the heart of Gold Country. Contact the club to book a tee time, request a wedding tour or start planning a group event.</p>
+    <address>
+      <strong>Phone:</strong> <a href="tel:+10000000000">(000) 000-0000</a><br>
+      <strong>Email:</strong> <a href="mailto:info@example.com">info@example.com</a>
+    </address>
+    <div class="btns" style="margin-top:22px"><a class="btn" href="mailto:info@example.com?subject=Event%20inquiry">Send an inquiry</a></div>
+  </div>
+  <div class="map" role="img" aria-label="Simple map: Stockton to La Contenta, 35 miles east">
+    <svg viewBox="0 0 400 150"><line x1="60" y1="75" x2="320" y2="75" stroke="#b5832a" stroke-width="3" stroke-dasharray="8 7"/><circle cx="60" cy="75" r="9" fill="#5d6757"/><circle cx="320" cy="75" r="11" fill="#1f3a2b"/><text x="60" y="108" text-anchor="middle" font-size="15" fill="currentColor">Stockton</text><text x="320" y="108" text-anchor="middle" font-size="15" fill="currentColor">La Contenta</text><text x="190" y="62" text-anchor="middle" font-size="14" fill="currentColor">35 miles east</text></svg>
+  </div>
+</section>
+</main>
+
+<footer><strong>La Contenta</strong>Golf, weddings and special events in Gold Country, California.</footer>
+</body>
+</html>
